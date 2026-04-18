@@ -13,6 +13,17 @@
 
 ---
 
+## 🛠️ Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,js,ts,react,nodejs,nextjs,vue,express,nestjs" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,azure,gcp,aws,heroku,nginx,linux,git,mongodb,postgres" /><br/>
+  <img src="https://skillicons.dev/icons?i=selenium,redis,graphql,tailwind,bootstrap,firebase,kafka,kubernetes,jenkins,grafana" /><br/>
+  <img src="https://skillicons.dev/icons?i=cs,java,php,go,ruby,django,flask,laravel,spring,electron" />
+</p>
+
+---
+
 ## 🧠 About Me
 
 ```python
@@ -99,17 +110,6 @@ Herramienta web para generar recibos/tickets en formato de **impresora térmica 
 Réplica funcional en **Flask** del portal de consulta de Cédula de Identificación Fiscal (CIF) del SAT mexicano. Útil para integración y pruebas de flujos de verificación fiscal sin depender de la disponibilidad del portal oficial.
 
 `Python` `Flask` `Web Scraping` `SAT México`
-
----
-
-## 🛠️ Languages & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,js,ts,react,nodejs,nextjs,vue,express,nestjs" /><br/>
-  <img src="https://skillicons.dev/icons?i=docker,azure,gcp,aws,heroku,nginx,linux,git,mongodb,postgres" /><br/>
-  <img src="https://skillicons.dev/icons?i=selenium,redis,graphql,tailwind,bootstrap,firebase,kafka,kubernetes,jenkins,grafana" /><br/>
-  <img src="https://skillicons.dev/icons?i=cs,java,php,go,ruby,django,flask,laravel,spring,electron" />
-</p>
 
 ---
 
